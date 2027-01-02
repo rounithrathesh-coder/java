@@ -35,15 +35,15 @@ Starting from **Day 030**, the daily challenges systematically advance through t
 | File | Topic | Date | Status |
 | :--- | :--- | :---: | :---: |
 | [`Day001_LRU_Cache.java`](daily/Day001_LRU_Cache.java) | Data Structures & System Design - LRU (Least Recently Used) Cache | 2026-11-02 | `Passing` |
-| [`Day002_Two_Sum_Optimal.java`](daily/Day002_Two_Sum_Optimal.java) | Arrays, Hash Maps | 2027-01-01 | `Passing` |
-| [`Day003_Valid_Parentheses_Stack.java`](daily/Day003_Valid_Parentheses_Stack.java) | Stack Data Structure | 2027-01-01 | `Passing` |
-| [`Day004_Java_Streams_And_Lambdas.java`](daily/Day004_Java_Streams_And_Lambdas.java) | Functional Programming in Modern Java | 2027-01-01 | `Passing` |
-| [`Day005_Producer_Consumer_BlockingQueue.java`](daily/Day005_Producer_Consumer_BlockingQueue.java) | Multithreading & Concurrent Collections | 2027-01-01 | `Passing` |
-| [`Day006_Trie_Prefix_Tree.java`](daily/Day006_Trie_Prefix_Tree.java) | Tree Data Structures & Autocomplete | 2027-01-01 | `Passing` |
-| [`Day007_Singleton_ThreadSafe_DoubleChecked.java`](daily/Day007_Singleton_ThreadSafe_DoubleChecked.java) | Creational Design Patterns & JVM Memory Model | 2027-01-01 | `Passing` |
-| [`Day008_Binary_Search_Rotated_Array.java`](daily/Day008_Binary_Search_Rotated_Array.java) | Binary Search | 2027-01-01 | `Passing` |
-| [`Day009_CompletableFuture_Async_Pipeline.java`](daily/Day009_CompletableFuture_Async_Pipeline.java) | Asynchronous Programming in Java 8+ | 2027-01-01 | `Passing` |
-| [`Day010_Observer_Pattern_EventBus.java`](daily/Day010_Observer_Pattern_EventBus.java) | Event-driven Architecture & Behavioral Design Patterns | 2027-01-01 | `Passing` |
+| [`Day002_Two_Sum_Optimal.java`](daily/Day002_Two_Sum_Optimal.java) | Arrays, Hash Maps | 2027-01-02 | `Passing` |
+| [`Day003_Valid_Parentheses_Stack.java`](daily/Day003_Valid_Parentheses_Stack.java) | Stack Data Structure | 2027-01-02 | `Passing` |
+| [`Day004_Java_Streams_And_Lambdas.java`](daily/Day004_Java_Streams_And_Lambdas.java) | Functional Programming in Modern Java | 2027-01-02 | `Passing` |
+| [`Day005_Producer_Consumer_BlockingQueue.java`](daily/Day005_Producer_Consumer_BlockingQueue.java) | Multithreading & Concurrent Collections | 2027-01-02 | `Passing` |
+| [`Day006_Trie_Prefix_Tree.java`](daily/Day006_Trie_Prefix_Tree.java) | Tree Data Structures & Autocomplete | 2027-01-02 | `Passing` |
+| [`Day007_Singleton_ThreadSafe_DoubleChecked.java`](daily/Day007_Singleton_ThreadSafe_DoubleChecked.java) | Creational Design Patterns & JVM Memory Model | 2027-01-02 | `Passing` |
+| [`Day008_Binary_Search_Rotated_Array.java`](daily/Day008_Binary_Search_Rotated_Array.java) | Binary Search | 2027-01-02 | `Passing` |
+| [`Day009_CompletableFuture_Async_Pipeline.java`](daily/Day009_CompletableFuture_Async_Pipeline.java) | Asynchronous Programming in Java 8+ | 2027-01-02 | `Passing` |
+| [`Day010_Observer_Pattern_EventBus.java`](daily/Day010_Observer_Pattern_EventBus.java) | Event-driven Architecture & Behavioral Design Patterns | 2027-01-02 | `Passing` |
 | [`Day011_Topological_Sort.java`](daily/Day011_Topological_Sort.java) | Graphs - Kahn's Algorithm for Topological Sort | 2026-11-08 | `Passing` |
 | [`Day012_Builder_Pattern.java`](daily/Day012_Builder_Pattern.java) | Design Patterns - Fluent Builder Pattern | 2026-11-09 | `Passing` |
 | [`Day013_Custom_Generic_LinkedList.java`](daily/Day013_Custom_Generic_LinkedList.java) | Data Structures - Generic Singly Linked List | 2026-11-10 | `Passing` |
@@ -105,6 +105,7 @@ Starting from **Day 030**, the daily challenges systematically advance through t
 | [`Day069_Parallel_Streams_And_ForkJoinPool.java`](daily/Day069_Parallel_Streams_And_ForkJoinPool.java) | REC Unit V - Parallel Streams & ForkJoinPool Work-Stealing | 2026-12-30 | `Passing` |
 | [`Day070_Bitwise_Operators_And_Pattern_Matching.java`](daily/Day070_Bitwise_Operators_And_Pattern_Matching.java) | REC Unit I - Bitwise Shift Operators & Pattern Matching Switch | 2026-12-31 | `Passing` |
 | [`Day071_Method_Overloading_Vs_Dynamic_Dispatch.java`](daily/Day071_Method_Overloading_Vs_Dynamic_Dispatch.java) | REC Unit II - Method Overloading vs Dynamic Method Overriding | 2027-01-01 | `Passing` |
+| [`Day072_Interface_Default_Static_Private_Methods.java`](daily/Day072_Interface_Default_Static_Private_Methods.java) | REC Unit III - Interfaces (Default, Static & Private Methods) | 2027-01-02 | `Passing` |
 
 ---
 
